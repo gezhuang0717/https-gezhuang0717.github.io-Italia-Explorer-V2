@@ -1,0 +1,1146 @@
+[
+  {
+    "id": 1,
+    "names": [
+      "Rome",
+      "罗马",
+      "Roma"
+    ],
+    "city": 1,
+    "guide": [
+      "The city grew from settlements on the Tiber into a republic and then an empire. The traditional founding date, 753 BCE, is legendary rather than a securely documented event. Read the city in layers: imperial ruins, medieval churches, Renaissance palaces and Baroque fountains. Start with the historic centre, then devote a separate morning to the archaeological park. Notice reused columns and masonry: later Rome literally incorporates earlier Rome.",
+      "罗马由台伯河畔聚落发展为共和国和帝国。传统建城年份公元前753年属于传说纪年，并非确证事件。游览时应辨认帝国遗址、中世纪教堂、文艺复兴宫殿和巴洛克喷泉四个层次。先游历史中心，再用独立半天参观考古公园。注意后世建筑重复利用的古代石柱和石材。"
+    ],
+    "highlights": [
+      [
+        "Layers of the historic centre",
+        "历史中心的建筑层次"
+      ],
+      [
+        "Imperial ruins",
+        "帝国遗址"
+      ],
+      [
+        "Reused ancient columns",
+        "再利用的古代石柱"
+      ]
+    ],
+    "official": "https://www.turismoroma.it/en",
+    "minutes": 0
+  },
+  {
+    "id": 2,
+    "names": [
+      "Vatican City",
+      "梵蒂冈",
+      "Città del Vaticano"
+    ],
+    "city": 2,
+    "guide": [
+      "The Lateran Treaty of 1929 established the modern sovereign state. Its artistic collections grew through centuries of papal patronage. Distinguish the museum entrance on Viale Vaticano from the basilica entrance at St Peter’s Square; they are separate security and access systems. Allow 3–4 hours for museums and 1–2 hours for the basilica, with a separate queue buffer.",
+      "1929年《拉特兰条约》确立现代梵蒂冈主权国家。教皇长期赞助艺术形成了庞大的收藏。博物馆入口在Viale Vaticano，圣彼得大教堂入口在圣彼得广场，两者安检及入口独立。博物馆安排3–4小时，教堂1–2小时，另留排队时间。"
+    ],
+    "highlights": [
+      [
+        "Papal art collections",
+        "教皇艺术收藏"
+      ],
+      [
+        "St Peter’s Square",
+        "圣彼得广场"
+      ],
+      [
+        "Basilica and dome",
+        "大教堂与穹顶"
+      ]
+    ],
+    "official": "",
+    "minutes": 0
+  },
+  {
+    "id": 3,
+    "names": [
+      "Florence",
+      "佛罗伦萨",
+      "Firenze"
+    ],
+    "city": 3,
+    "guide": [
+      "Medici banking wealth and civic competition supported artists, architects and scholars. Compare the cathedral’s engineering with the Uffizi’s paintings and Galileo’s instruments: all reflect new approaches to observation, geometry and representation. The compact centre is walkable; cross the Arno for the panoramic viewpoint only after the indoor visits.",
+      "美第奇家族的银行财富和城市竞争促进艺术、建筑及科学发展。将大教堂工程、乌菲兹绘画和伽利略仪器联系起来观察，理解几何、观察与再现方式的变化。历史中心适合步行，室内参观结束后再过阿诺河登观景台。"
+    ],
+    "highlights": [
+      [
+        "Brunelleschi’s dome",
+        "布鲁内莱斯基穹顶"
+      ],
+      [
+        "The Uffizi paintings",
+        "乌菲兹名画"
+      ],
+      [
+        "Galileo’s instruments",
+        "伽利略的科学仪器"
+      ]
+    ],
+    "official": "",
+    "minutes": 0
+  },
+  {
+    "id": 4,
+    "names": [
+      "Pisa",
+      "比萨",
+      "Pisa"
+    ],
+    "city": 4,
+    "guide": [
+      "A medieval maritime republic, Pisa invested its wealth in the cathedral complex. The tower is a bell tower, not a defensive structure. The university, founded in 1343, links the city to Galileo. Start at the cathedral complex while daylight remains, then return through the medieval university quarter.",
+      "比萨曾是中世纪海上共和国，将财富投入大教堂建筑群。斜塔是钟楼而非防御建筑。1343年建立的比萨大学与伽利略密切相关。趁白天先参观大教堂建筑群，再经大学所在的中世纪街区返回。"
+    ],
+    "highlights": [
+      [
+        "Cathedral complex",
+        "大教堂建筑群"
+      ],
+      [
+        "Leaning bell tower",
+        "倾斜的钟楼"
+      ],
+      [
+        "University quarter",
+        "大学街区"
+      ]
+    ],
+    "official": "",
+    "minutes": 0
+  },
+  {
+    "id": 5,
+    "names": [
+      "Spanish Steps",
+      "西班牙广场及台阶",
+      "Piazza di Spagna"
+    ],
+    "city": 1,
+    "guide": [
+      "Built in 1723–1725, the staircase connects the square to Trinità dei Monti. At the bottom examine the boat-shaped Barcaccia fountain, associated with Pietro and Gian Lorenzo Bernini. Climb for the view down Via dei Condotti; do not sit on the protected steps. Allow 25–40 minutes.",
+      "台阶建于1723–1725年，连接广场与山上的圣三一教堂。底部的破船喷泉与贝尔尼尼父子有关。登顶俯瞰Via dei Condotti，注意不要坐在受保护的台阶上。建议25–40分钟。"
+    ],
+    "highlights": [
+      [
+        "Barcaccia fountain",
+        "破船喷泉"
+      ],
+      [
+        "Trinità dei Monti",
+        "圣三一教堂"
+      ],
+      [
+        "View down Via dei Condotti",
+        "俯瞰孔多蒂街"
+      ]
+    ],
+    "official": "",
+    "minutes": 30
+  },
+  {
+    "id": 6,
+    "names": [
+      "Trevi Fountain",
+      "许愿池",
+      "Fontana di Trevi"
+    ],
+    "city": 1,
+    "guide": [
+      "Completed in 1762, the fountain terminates the Acqua Vergine water system. Identify Oceanus at the centre, the two contrasting horses and Tritons, and the palace façade integrated into the sculpture. The horses suggest calm and turbulent water. Coin throwing is a modern visitor tradition; use designated access and obey local crowd controls. Allow 20–35 minutes.",
+      "喷泉于1762年完工，是古老处女水道系统的终点。中央人物是海洋神Oceanus，并非通常误称的海神尼普顿；两匹马与特里同表现平静和汹涌的水。观察雕塑与宫殿立面的融合。投币属于旅游传统，遵守现场限流。建议20–35分钟。"
+    ],
+    "highlights": [
+      [
+        "Oceanus at the centre",
+        "中央的海洋神"
+      ],
+      [
+        "Two horses and Tritons",
+        "两匹马与特里同"
+      ],
+      [
+        "Palace façade",
+        "宫殿立面"
+      ]
+    ],
+    "official": "",
+    "minutes": 25
+  },
+  {
+    "id": 7,
+    "names": [
+      "Pantheon",
+      "万神殿",
+      "Pantheon"
+    ],
+    "city": 1,
+    "guide": [
+      "The present building largely dates to Hadrian’s reign, although its façade retains Agrippa’s inscription. Enter through the bronze doors, look up at the approximately 43.3 m dome and 8.9 m oculus, then inspect the coffers and floor drainage. The dome’s graded aggregate and reduced thickness lower its self-weight. Find Raphael’s tomb and the royal tombs. Allow 40–60 minutes; ticket and worship access may differ.",
+      "现存主体主要建于哈德良时期，正面仍保留阿格里帕铭文。穿过青铜门后观察约43.3米直径的穹顶和约8.9米天窗，再看藻井与地面排水。混凝土骨料由重到轻、厚度逐渐减小，有助于降低自重。寻找拉斐尔及意大利王室墓葬。建议40–60分钟，礼拜与游客入场规则可能不同。"
+    ],
+    "highlights": [
+      [
+        "Agrippa’s inscription",
+        "阿格里帕铭文"
+      ],
+      [
+        "Dome and oculus",
+        "穹顶与圆形天窗"
+      ],
+      [
+        "Raphael’s tomb",
+        "拉斐尔墓"
+      ]
+    ],
+    "official": "",
+    "minutes": 50
+  },
+  {
+    "id": 8,
+    "names": [
+      "Navona Square",
+      "纳沃纳广场",
+      "Piazza Navona"
+    ],
+    "city": 1,
+    "guide": [
+      "The elongated plan follows Domitian’s stadium. Bernini’s Fountain of the Four Rivers represents the Nile, Ganges, Danube and Río de la Plata. Compare it with Borromini’s Sant’Agnese in Agone façade; the popular story that the statues recoil from the church is chronologically doubtful. Walk the full oval and examine the other two fountains. Allow 30–45 minutes.",
+      "狭长广场继承图密善竞技场轮廓。贝尔尼尼四河喷泉象征尼罗河、恒河、多瑙河和拉普拉塔河。对比博罗米尼的圣阿涅塞教堂立面；雕像因厌恶教堂而遮脸的故事在时间顺序上并不可靠。沿广场走一圈并观察另外两座喷泉。建议30–45分钟。"
+    ],
+    "highlights": [
+      [
+        "Stadium outline",
+        "竞技场轮廓"
+      ],
+      [
+        "Fountain of the Four Rivers",
+        "四河喷泉"
+      ],
+      [
+        "Sant’Agnese façade",
+        "圣阿涅塞教堂立面"
+      ]
+    ],
+    "official": "",
+    "minutes": 35
+  },
+  {
+    "id": 9,
+    "names": [
+      "Campo de’ Fiori",
+      "鲜花广场",
+      "Campo de’ Fiori"
+    ],
+    "city": 1,
+    "guide": [
+      "The statue commemorates Giordano Bruno, executed here in 1600 after an Inquisition trial involving theological as well as philosophical disputes. Do not reduce his case to a single astronomical claim. The morning market and evening cafés show the square’s continuing civic life. Allow 20 minutes.",
+      "广场雕像纪念1600年在此被处决的布鲁诺，其宗教裁判涉及神学与哲学争议，不能简单归结为单一的天文学观点。白天市场和夜间咖啡馆体现广场持续的城市生活。建议20分钟。"
+    ],
+    "highlights": [
+      [
+        "Giordano Bruno statue",
+        "布鲁诺雕像"
+      ],
+      [
+        "Morning market",
+        "早市"
+      ],
+      [
+        "Evening cafés",
+        "傍晚的咖啡馆"
+      ]
+    ],
+    "official": "",
+    "minutes": 20
+  },
+  {
+    "id": 10,
+    "names": [
+      "Colosseum",
+      "斗兽场",
+      "Colosseo"
+    ],
+    "city": 1,
+    "guide": [
+      "Opened in AD 80 under Titus, the Flavian Amphitheatre used concrete vaults and radial corridors to manage large crowds. Begin at the timed entrance, follow the permitted lower and upper public levels, inspect the arena outline, exposed hypogeum and seating hierarchy, then view the exterior orders of columns. Underground and arena-floor access require appropriate tickets. Imagine the wooden arena above the service tunnels; the exposed ruins are not the original spectator view. Allow 75 minutes inside on the standard 24h ticket. Arrive 15 minutes early.",
+      "公元80年提图斯皇帝时期启用的弗拉维圆形剧场利用混凝土拱券及放射状通道组织大量观众。按预约入口进入，沿开放的一、二层观察竞技场轮廓、裸露地下设施和等级座席，再看外墙不同柱式。地下层与竞技场地板需要相应票种。想象地下通道上方原有木质竞技场地板，今日裸露遗迹并非古代观众所见。标准24小时票限场内参观75分钟，请提前15分钟到达。"
+    ],
+    "highlights": [
+      [
+        "Exposed hypogeum",
+        "裸露的地下设施"
+      ],
+      [
+        "Tiered seating",
+        "分层座席"
+      ],
+      [
+        "Radial corridors",
+        "放射状通道"
+      ]
+    ],
+    "official": "https://ticketing.colosseo.it/en/",
+    "minutes": 75
+  },
+  {
+    "id": 11,
+    "names": [
+      "Arch of Constantine",
+      "君士坦丁凯旋门",
+      "Arco di Costantino"
+    ],
+    "city": 1,
+    "guide": [
+      "Dedicated in 315 after Constantine’s victory over Maxentius, the arch reuses reliefs from earlier emperors. Compare the naturalistic older roundels with the more frontal fourth-century frieze. The contrast is evidence of changing imperial visual language, not simply declining skill. View from outside for 10–15 minutes.",
+      "凯旋门于315年落成，纪念君士坦丁击败马克森提乌斯。它重复使用早期皇帝时期的浮雕。对比自然主义圆形浮雕与四世纪正面化人物带饰，理解帝国视觉语言变化，而非简单认为技术衰退。外部参观10–15分钟。"
+    ],
+    "highlights": [
+      [
+        "Reused imperial reliefs",
+        "沿用的帝国浮雕"
+      ],
+      [
+        "Sculpted roundels",
+        "圆形浮雕"
+      ],
+      [
+        "Fourth-century frieze",
+        "四世纪带状浮雕"
+      ]
+    ],
+    "official": "",
+    "minutes": 15
+  },
+  {
+    "id": 12,
+    "names": [
+      "Roman Forum",
+      "古罗马广场",
+      "Foro Romano"
+    ],
+    "city": 1,
+    "guide": [
+      "The Forum was a political, legal and religious centre. Follow the Via Sacra and identify the Arch of Titus (Jerusalem triumph reliefs), Basilica of Maxentius (huge vaults), Temple of Antoninus and Faustina, Temple of Vesta and House of the Vestals, Curia and Temple of Saturn. The buildings span many centuries; the present ruins never existed together in exactly this form. Allow 90 minutes and use the site map; entry and exit paths may be one-way.",
+      "古罗马广场是政治、司法和宗教中心。沿圣道寻找提图斯凯旋门（耶路撒冷凯旋浮雕）、马克森提乌斯巴西利卡（巨大拱顶）、安东尼与福斯蒂娜神庙、维斯塔神庙与贞女之家、元老院及萨图恩神庙。建筑跨越多个世纪，今日遗址并非某一时代完整原貌。建议90分钟，按现场地图及单向通行规则游览。"
+    ],
+    "highlights": [
+      [
+        "Via Sacra and Arch of Titus",
+        "圣道与提图斯凯旋门"
+      ],
+      [
+        "Vaults of Maxentius",
+        "马克森提乌斯巴西利卡拱顶"
+      ],
+      [
+        "Temple of Vesta",
+        "维斯塔神庙"
+      ]
+    ],
+    "official": "https://ticketing.colosseo.it/en/",
+    "minutes": 90
+  },
+  {
+    "id": 13,
+    "names": [
+      "Palatine Hill",
+      "帕拉蒂尼山",
+      "Palatino"
+    ],
+    "city": 1,
+    "guide": [
+      "Tradition places Romulus’s settlement here; later emperors built vast residences, giving rise to the word palace. Prioritize the Domus Flavia audience spaces, the stadium-shaped garden and the terrace overlooking the Forum. Some decorated houses need special access. Allow 45–60 minutes; uneven ground and stairs are common.",
+      "传说罗慕路斯在此建城，后世皇帝修建庞大宫殿，英语palace亦源于此地名。重点看弗拉维宫殿接见空间、竞技场形花园和俯瞰广场的平台。部分壁画住宅需特殊票种。建议45–60分钟，注意不平路面及台阶。"
+    ],
+    "highlights": [
+      [
+        "Domus Flavia",
+        "弗拉维宫殿"
+      ],
+      [
+        "Stadium garden",
+        "竞技场形花园"
+      ],
+      [
+        "Forum overlook",
+        "古罗马广场观景台"
+      ]
+    ],
+    "official": "https://ticketing.colosseo.it/en/",
+    "minutes": 50
+  },
+  {
+    "id": 14,
+    "names": [
+      "Capitoline Hill",
+      "卡比托利欧山",
+      "Campidoglio"
+    ],
+    "city": 1,
+    "guide": [
+      "Michelangelo redesigned the civic square in the sixteenth century. Approach via the Cordonata ramp, examine the trapezoidal plan and the replica equestrian Marcus Aurelius. The original bronze, Capitoline Wolf and Dying Gaul are inside the Capitoline Museums; allow 2 hours only if replacing another visit. Outdoor square: 20 minutes.",
+      "米开朗基罗于16世纪重新设计市政广场。从缓坡台阶进入，观察梯形布局与马可·奥勒留骑马像复制品。青铜原作、母狼像和垂死的高卢人位于卡比托利欧博物馆；如入馆需另安排约2小时并替换其他景点。室外20分钟。"
+    ],
+    "highlights": [
+      [
+        "Cordonata ramp",
+        "科尔多纳塔缓坡台阶"
+      ],
+      [
+        "Michelangelo’s square",
+        "米开朗基罗设计的广场"
+      ],
+      [
+        "Marcus Aurelius replica",
+        "马可·奥勒留骑马像复制品"
+      ]
+    ],
+    "official": "",
+    "minutes": 20
+  },
+  {
+    "id": 15,
+    "names": [
+      "Venice Square",
+      "威尼斯广场",
+      "Piazza Venezia"
+    ],
+    "city": 1,
+    "guide": [
+      "The Vittoriano commemorates Victor Emmanuel II and Italian unification. Look for the equestrian statue, colonnade and Tomb of the Unknown Soldier. The white monument contrasts with the ancient ruins nearby. Palazzo Venezia also has a twentieth-century political history. Allow 25–40 minutes; terrace access is optional.",
+      "祖国祭坛纪念维托里奥·埃马努埃莱二世及意大利统一。观察骑马像、柱廊和无名战士墓。白色纪念建筑与邻近古代遗迹形成鲜明对比。威尼斯宫也具有20世纪政治历史。建议25–40分钟，观景电梯另选。"
+    ],
+    "highlights": [
+      [
+        "Vittoriano colonnade",
+        "祖国祭坛柱廊"
+      ],
+      [
+        "Tomb of the Unknown Soldier",
+        "无名战士墓"
+      ],
+      [
+        "Palazzo Venezia",
+        "威尼斯宫"
+      ]
+    ],
+    "official": "",
+    "minutes": 30
+  },
+  {
+    "id": 16,
+    "names": [
+      "Trastevere",
+      "特拉斯提弗列区",
+      "Trastevere"
+    ],
+    "city": 1,
+    "guide": [
+      "The name means across the Tiber. Walk to Piazza di Santa Maria in Trastevere and, if open, examine the medieval apse mosaics and gilded ceiling of the basilica. Narrow lanes reveal the older residential scale of Rome. Allow 45–75 minutes plus dinner.",
+      "名称意为台伯河对岸。步行至圣母广场，如教堂开放，观察中世纪后殿马赛克和镀金天花板。狭窄街巷展示罗马旧式居民区尺度。建议45–75分钟，晚餐另计。"
+    ],
+    "highlights": [
+      [
+        "Santa Maria square",
+        "圣母广场"
+      ],
+      [
+        "Medieval apse mosaics",
+        "中世纪后殿马赛克"
+      ],
+      [
+        "Gilded ceiling",
+        "镀金天花板"
+      ]
+    ],
+    "official": "",
+    "minutes": 60
+  },
+  {
+    "id": 17,
+    "names": [
+      "Vatican Museums",
+      "梵蒂冈博物馆",
+      "Musei Vaticani"
+    ],
+    "city": 2,
+    "guide": [
+      "Enter at Viale Vaticano with timed ticket and ID. Suggested highlights, subject to the actual one-way route: Pio-Clementino Museum (Laocoön, Apollo Belvedere, Belvedere Torso); Gallery of Candelabra; Tapestries; Gallery of Maps (sixteenth-century regional cartography); Raphael Rooms (School of Athens, Disputation); Sistine Chapel. In School of Athens identify Plato pointing upward and Aristotle gesturing horizontally, with Euclid traditionally identified among the geometers. Optional Pinacoteca includes Raphael’s Transfiguration; do not add it if time is short. Reserve 3–4 hours; check room closures and follow staff directions. The normal public exit does not guarantee direct basilica access.",
+      "凭预约票和证件从Viale Vaticano进入。按实际单向路线优先看：庇护-克莱孟博物馆（拉奥孔、观景楼阿波罗、观景楼躯干）；烛台长廊；挂毯长廊；地图长廊（16世纪地区地图）；拉斐尔画室（雅典学院、圣礼之争）；西斯廷教堂。在《雅典学院》中辨认向上指的柏拉图、手掌水平的亚里士多德，以及通常被认作欧几里得的几何学家。绘画馆的拉斐尔《基督显圣》可选，时间紧则舍弃。预留3–4小时，服从现场路线与关闭安排。普通出口不保证直通大教堂。"
+    ],
+    "highlights": [
+      [
+        "Laocoön group",
+        "拉奥孔群雕"
+      ],
+      [
+        "Gallery of Maps",
+        "地图长廊"
+      ],
+      [
+        "Raphael’s School of Athens",
+        "拉斐尔《雅典学院》"
+      ]
+    ],
+    "official": "https://tickets.museivaticani.va/",
+    "minutes": 210
+  },
+  {
+    "id": 18,
+    "names": [
+      "Sistine Chapel",
+      "西斯廷教堂",
+      "Cappella Sistina"
+    ],
+    "city": 2,
+    "guide": [
+      "Michelangelo painted the ceiling in 1508–1512 and the Last Judgment in 1536–1541. First look at the central Genesis panels, especially Creation of Adam; then prophets and sibyls; then the altar wall with Christ and the resurrected dead. Earlier wall frescoes narrate Moses and Christ. The chapel hosts papal conclaves. Allow 15–25 minutes within the museum visit; silence and no photography are required.",
+      "米开朗基罗于1508–1512年绘制天顶画，1536–1541年绘制《最后的审判》。先看中央《创世记》系列，尤其《创造亚当》，再看先知与女预言家，最后看祭坛墙的基督与复活者。较早的侧墙壁画叙述摩西和基督。教堂也是教皇选举场所。馆内预留15–25分钟，保持安静且禁止拍照。"
+    ],
+    "highlights": [
+      [
+        "Creation of Adam",
+        "《创造亚当》"
+      ],
+      [
+        "Prophets and sibyls",
+        "先知与女预言家"
+      ],
+      [
+        "Last Judgment",
+        "《最后的审判》"
+      ]
+    ],
+    "official": "https://tickets.museivaticani.va/",
+    "minutes": 20
+  },
+  {
+    "id": 19,
+    "names": [
+      "St Peter’s Basilica",
+      "圣彼得大教堂",
+      "Basilica di San Pietro"
+    ],
+    "city": 2,
+    "guide": [
+      "The present basilica was built mainly in 1506–1626 over the site traditionally associated with Peter’s burial. From Bernini’s colonnade enter through security; immediately right is Michelangelo’s Pietà. Continue along the nave to Bernini’s bronze Baldachin, the crossing dome and the Cathedra Petri at the apse. Observe the enormous scale of the lettering and piers. The grottoes and dome are optional separate routes; the ancient necropolis requires a special reservation. Allow 60–90 minutes inside plus security; services may restrict access.",
+      "现存教堂主要建于1506–1626年，位于传统认为圣彼得墓葬所在地点。由贝尔尼尼柱廊进入安检，入门右侧为米开朗基罗《圣殇》。沿中殿前进，观察贝尔尼尼青铜华盖、交叉部穹顶及后殿圣彼得宝座。注意巨大铭文字体与支墩尺度。地下墓窟与登顶为可选独立路线，古代墓地需特殊预约。内部60–90分钟，安检另计，礼仪可能限制参观。"
+    ],
+    "highlights": [
+      [
+        "Michelangelo’s Pietà",
+        "米开朗基罗《圣殇》"
+      ],
+      [
+        "Bernini’s Baldachin",
+        "贝尔尼尼青铜华盖"
+      ],
+      [
+        "Chair of St Peter",
+        "圣彼得宝座"
+      ]
+    ],
+    "official": "https://www.basilicasanpietro.va/en/",
+    "minutes": 75
+  },
+  {
+    "id": 20,
+    "names": [
+      "Castel Sant’Angelo",
+      "圣天使城堡",
+      "Castel Sant’Angelo"
+    ],
+    "city": 1,
+    "guide": [
+      "Originally Hadrian’s mausoleum, later a fortress and papal refuge. The Passetto di Borgo links the fortress to the Vatican area. If entering, follow the ancient ramp, papal apartments and rooftop terrace; the bridge’s angel sculptures form an outdoor alternative. Allow 60–90 minutes inside or 20 minutes outside.",
+      "最初是哈德良陵墓，后来成为堡垒和教皇避难所。Passetto di Borgo通道连接城堡与梵蒂冈区域。入内重点看古代坡道、教皇居室和屋顶平台；桥上的天使雕塑可作为室外替代。内部60–90分钟，外部20分钟。"
+    ],
+    "highlights": [
+      [
+        "Ancient ramp",
+        "古代坡道"
+      ],
+      [
+        "Papal apartments",
+        "教皇居室"
+      ],
+      [
+        "Bridge of angels",
+        "天使雕像与桥梁"
+      ]
+    ],
+    "official": "",
+    "minutes": 75
+  },
+  {
+    "id": 21,
+    "names": [
+      "Circus Maximus",
+      "马克西穆斯竞技场",
+      "Circo Massimo"
+    ],
+    "city": 1,
+    "guide": [
+      "This long valley hosted chariot racing, with a central barrier and turning posts. Today the landscape is largely open; use the Palatine skyline to understand its scale.",
+      "长形谷地曾举行战车比赛，中央设分隔带与转弯柱。今日主要是开放空间，可借帕拉蒂尼山天际线理解尺度。"
+    ],
+    "highlights": [
+      [
+        "Chariot racing valley",
+        "战车竞技场谷地"
+      ],
+      [
+        "Palatine skyline",
+        "帕拉蒂尼山天际线"
+      ]
+    ],
+    "official": "https://www.turismoroma.it/en",
+    "minutes": 20
+  },
+  {
+    "id": 22,
+    "names": [
+      "Leaning Tower",
+      "比萨斜塔",
+      "Torre pendente di Pisa"
+    ],
+    "city": 4,
+    "guide": [
+      "Construction began in 1173; differential settlement of soft ground caused the tilt. Later builders compensated with uneven upper courses. Modern stabilization included controlled soil extraction. From outside compare the curved axis and horizontal ground; inside the spiral staircase leads to the bell chamber if your timed ticket permits. The climb is strenuous and bag restrictions apply. Allow 30–45 minutes for climbing plus check-in. Galileo’s famous falling-body demonstration is a later biographical account, not securely documented contemporary evidence.",
+      "1173年开工，软土地基不均匀沉降导致倾斜。后期施工以不等高砌层补偿，现代加固包括受控取土。外部观察弯曲轴线与水平地面，持预约票可沿螺旋楼梯登钟室。登塔费力且有行李限制。登塔30–45分钟，报到另计。伽利略落体实验来自较晚传记，缺乏可靠同时代证据。"
+    ],
+    "highlights": [
+      [
+        "Curved tower axis",
+        "弯曲的塔身轴线"
+      ],
+      [
+        "Spiral staircase",
+        "螺旋楼梯"
+      ],
+      [
+        "Bell chamber",
+        "钟室"
+      ]
+    ],
+    "official": "https://www.opapisa.it/en/",
+    "minutes": 40
+  },
+  {
+    "id": 23,
+    "names": [
+      "Square of Miracles",
+      "奇迹广场",
+      "Piazza dei Miracoli"
+    ],
+    "city": 4,
+    "guide": [
+      "Visit the cathedral first if open: striped marble, Giovanni Pisano’s pulpit and the apse mosaic. Then the Baptistery: Nicola Pisano’s pulpit and remarkable acoustics; demonstrations are not guaranteed. Camposanto contains monumental tombs and frescoes including the Triumph of Death. These are separate monuments with access rules. Allow 90–150 minutes for the complex, excluding tower climb.",
+      "如开放先看大教堂：条纹大理石、乔瓦尼·皮萨诺讲坛及后殿马赛克。再看洗礼堂：尼古拉·皮萨诺讲坛和独特声学，现场声学演示不保证。纪念墓园有墓葬及《死亡的胜利》等壁画。各建筑有独立入场规则。建筑群建议90–150分钟，不含登塔。"
+    ],
+    "highlights": [
+      [
+        "Giovanni Pisano’s pulpit",
+        "乔瓦尼·皮萨诺讲坛"
+      ],
+      [
+        "Baptistery acoustics",
+        "洗礼堂声学"
+      ],
+      [
+        "Triumph of Death fresco",
+        "《死亡的胜利》壁画"
+      ]
+    ],
+    "official": "https://www.opapisa.it/en/",
+    "minutes": 120
+  },
+  {
+    "id": 24,
+    "names": [
+      "Knights’ Square",
+      "骑士广场",
+      "Piazza dei Cavalieri"
+    ],
+    "city": 4,
+    "guide": [
+      "Vasari redesigned this former civic centre for the Order of St Stephen. Look at Palazzo della Carovana’s decorated façade and the clock palace, associated with the Ugolino story in Dante’s Inferno. The palace houses the Scuola Normale Superiore; do not assume public interior access. Allow 15–25 minutes.",
+      "瓦萨里为圣斯蒂芬骑士团改造原市政中心。观察卡罗瓦纳宫装饰立面和钟楼宫，后者与但丁《地狱篇》的乌戈利诺故事相关。宫殿现为比萨高等师范学校，不应默认可入内。建议15–25分钟。"
+    ],
+    "highlights": [
+      [
+        "Palazzo della Carovana",
+        "卡罗瓦纳宫"
+      ],
+      [
+        "Clock palace",
+        "钟楼宫"
+      ],
+      [
+        "Ugolino’s story in Dante",
+        "但丁笔下的乌戈利诺"
+      ]
+    ],
+    "official": "",
+    "minutes": 20
+  },
+  {
+    "id": 25,
+    "names": [
+      "University of Pisa",
+      "比萨大学",
+      "Università di Pisa"
+    ],
+    "city": 4,
+    "guide": [
+      "Galileo studied medicine here before turning to mathematics and later taught mathematics. His work challenged Aristotelian motion through mathematical reasoning and experiments. View historic university buildings from public streets; academic interiors may close on holidays. The botanical garden is an optional separate visit if open.",
+      "伽利略曾在此学习医学，后转向数学并任教。他通过数学推理与实验挑战亚里士多德运动理论。可从公共街道观察历史校舍，节假日教学建筑可能关闭。植物园如开放可另选参观。"
+    ],
+    "highlights": [
+      [
+        "Historic university façades",
+        "历史校舍立面"
+      ],
+      [
+        "Galileo’s years in Pisa",
+        "伽利略的比萨岁月"
+      ],
+      [
+        "Botanical garden",
+        "植物园"
+      ]
+    ],
+    "official": "",
+    "minutes": 20
+  },
+  {
+    "id": 26,
+    "names": [
+      "Uffizi Gallery",
+      "乌菲兹美术馆",
+      "Galleria degli Uffizi"
+    ],
+    "city": 3,
+    "guide": [
+      "Vasari designed the offices for Cosimo I in 1560; Medici collections later became a public museum. Use the timed entrance and current floor plan. Essential sequence: medieval altarpieces by Giotto and contemporaries; Botticelli’s Primavera and Birth of Venus; Leonardo’s Annunciation and unfinished Adoration of the Magi; Michelangelo’s Doni Tondo; Raphael’s Madonna of the Goldfinch; Titian’s Venus of Urbino; Caravaggio’s Medusa and Bacchus. Compare medieval gold backgrounds with Renaissance perspective and later dramatic lighting. Works may be on loan or moved. Allow 2–3 hours; if only 90 minutes prioritize Botticelli, Leonardo and Michelangelo. David’s original is in the Accademia, not here.",
+      "瓦萨里于1560年为科西莫一世设计行政办公楼，美第奇收藏后来成为公共博物馆。凭预约票入场并查看当日楼层图。必看顺序：乔托及同时代中世纪祭坛画；波提切利《春》《维纳斯的诞生》；达芬奇《天使报喜》《三博士来朝》（未完成）；米开朗基罗《多尼圆画》；拉斐尔《金翅雀圣母》；提香《乌尔比诺的维纳斯》；卡拉瓦乔《美杜莎》《酒神巴克斯》。对比中世纪金色背景、文艺复兴透视与后期戏剧性光影。作品可能外借或调整。建议2–3小时；仅90分钟则优先波提切利、达芬奇和米开朗基罗。《大卫》原作在学院美术馆，不在此馆。"
+    ],
+    "highlights": [
+      [
+        "Botticelli’s Birth of Venus",
+        "波提切利《维纳斯的诞生》"
+      ],
+      [
+        "Leonardo’s Annunciation",
+        "达芬奇《天使报喜》"
+      ],
+      [
+        "Michelangelo’s Doni Tondo",
+        "米开朗基罗《多尼圆画》"
+      ]
+    ],
+    "official": "https://www.uffizi.it/en/tickets",
+    "minutes": 135
+  },
+  {
+    "id": 27,
+    "names": [
+      "Galileo Museum",
+      "伽利略博物馆",
+      "Museo Galileo"
+    ],
+    "city": 3,
+    "guide": [
+      "Start with the Medici collections: mathematical instruments, globes and Santucci’s monumental armillary sphere. In the Galileo section locate the two surviving original telescopes and the objective lens associated with his discoveries. A Galilean telescope uses a positive objective and negative eyepiece, producing an upright virtual image; angular magnification is approximately the objective focal length divided by the magnitude of the eyepiece focal length. Continue to the Lorraine collections: vacuum pumps, pneumatic demonstrations, electrical machines, thermometers and precision instruments. Compare instrument scales, calibration and sources of systematic error with modern laboratory practice. Allow 90–120 minutes; prioritize the telescopes and experimental apparatus over souvenir shopping.",
+      "先看美第奇收藏：数学仪器、地球仪和桑图奇大型浑天仪。伽利略展区寻找两架现存原始望远镜及与其发现相关的物镜。伽利略式望远镜采用正焦距物镜和负焦距目镜，形成正立虚像；角放大率近似为物镜焦距除以目镜焦距绝对值。再看洛林家族收藏：真空泵、气动演示装置、静电机、温度计及精密仪器。结合现代实验室实践比较刻度、校准和系统误差来源。建议90–120分钟，优先望远镜与实验装置而非购物。"
+    ],
+    "highlights": [
+      [
+        "Santucci’s armillary sphere",
+        "桑图奇浑天仪"
+      ],
+      [
+        "Original telescopes",
+        "伽利略望远镜原件"
+      ],
+      [
+        "Vacuum pumps and electrical machines",
+        "真空泵与静电机"
+      ]
+    ],
+    "official": "https://www.museogalileo.it/en/",
+    "minutes": 105
+  },
+  {
+    "id": 28,
+    "names": [
+      "Santa Croce Basilica",
+      "圣十字大教堂",
+      "Basilica di Santa Croce"
+    ],
+    "city": 3,
+    "guide": [
+      "This Franciscan church became a memorial to Italian intellectual life. Find Galileo’s monument on the left aisle and Michelangelo’s on the right, then Machiavelli and Rossini memorials. Dante’s monument is a cenotaph: his remains are in Ravenna. If accessible, examine Giotto’s chapel frescoes and Brunelleschi’s Pazzi Chapel. Galileo died in 1642 and his remains were transferred to the monumental tomb in 1737. Allow 60–75 minutes.",
+      "这座方济各会教堂成为意大利知识文化名人的纪念地。寻找左侧伽利略墓、右侧米开朗基罗墓，再看马基雅维利和罗西尼纪念墓。但丁纪念碑是衣冠冢，其遗骸在拉文纳。如开放，观察乔托礼拜堂壁画与布鲁内莱斯基帕齐礼拜堂。伽利略1642年去世，1737年迁葬至现纪念墓。建议60–75分钟。"
+    ],
+    "highlights": [
+      [
+        "Galileo’s tomb",
+        "伽利略墓"
+      ],
+      [
+        "Michelangelo’s tomb",
+        "米开朗基罗墓"
+      ],
+      [
+        "Pazzi Chapel",
+        "帕齐礼拜堂"
+      ]
+    ],
+    "official": "https://www.santacroceopera.it/en/",
+    "minutes": 65
+  },
+  {
+    "id": 29,
+    "names": [
+      "Florence Cathedral",
+      "圣母百花大教堂",
+      "Cattedrale di Santa Maria del Fiore"
+    ],
+    "city": 3,
+    "guide": [
+      "Brunelleschi’s dome, built 1420–1436, spans a huge octagonal opening using a double shell, ribs and innovative brickwork. From the square compare the cathedral façade, Giotto’s bell tower and Baptistery doors (outdoor replicas of the Gates of Paradise; originals in the museum). Inside look up at the Last Judgment frescoes by Vasari and Zuccari. Dome climb requires a timed pass and hundreds of steps; it cannot comfortably fit the full museum day. Exterior 30 minutes; interior or climb adds 45–90 minutes plus queues.",
+      "布鲁内莱斯基穹顶建于1420–1436年，采用双层壳体、肋骨及创新砌砖方法跨越巨大八角形开口。从广场对比教堂立面、乔托钟楼和洗礼堂大门（天堂之门室外为复制品，原作在博物馆）。内部仰看瓦萨里和祖卡里《最后的审判》壁画。登穹顶需预约且有数百级台阶，难以与完整博物馆日同时安排。外部30分钟，内部或登顶另加45–90分钟及排队。"
+    ],
+    "highlights": [
+      [
+        "Brunelleschi’s double shell",
+        "布鲁内莱斯基双层穹顶"
+      ],
+      [
+        "Giotto’s bell tower",
+        "乔托钟楼"
+      ],
+      [
+        "Gates of Paradise replicas",
+        "天堂之门复制品"
+      ]
+    ],
+    "official": "https://duomo.firenze.it/en/home",
+    "minutes": 30
+  },
+  {
+    "id": 30,
+    "names": [
+      "Signoria Square",
+      "市政广场",
+      "Piazza della Signoria"
+    ],
+    "city": 3,
+    "guide": [
+      "The Palazzo Vecchio symbolizes republican government and later Medici power. Outside see the David replica, Neptune fountain and Loggia dei Lanzi sculptures, especially Cellini’s bronze Perseus and Giambologna’s Rape of the Sabine Women. Walk around the latter to appreciate its spiralling composition. The original David is at the Accademia. Allow 25–40 minutes outside.",
+      "旧宫象征共和国政府及后来的美第奇权力。室外看《大卫》复制品、海神喷泉及佣兵凉廊雕塑，尤其切利尼青铜《珀耳修斯》和詹博洛尼亚《劫夺萨宾妇女》。绕后者观察螺旋构图。《大卫》原作在学院美术馆。室外25–40分钟。"
+    ],
+    "highlights": [
+      [
+        "Palazzo Vecchio",
+        "旧宫"
+      ],
+      [
+        "Cellini’s Perseus",
+        "切利尼《珀耳修斯》"
+      ],
+      [
+        "Giambologna’s spiral group",
+        "詹博洛尼亚螺旋构图群雕"
+      ]
+    ],
+    "official": "",
+    "minutes": 30
+  },
+  {
+    "id": 31,
+    "names": [
+      "Old Bridge",
+      "老桥",
+      "Ponte Vecchio"
+    ],
+    "city": 3,
+    "guide": [
+      "The present bridge dates to 1345. Shops line the crossing; the elevated Vasari Corridor was built in 1565 to connect Medici residences and government offices. View the bridge from the riverbank before crossing, then look back toward the Uffizi. Corridor entry is separate. Allow 20–30 minutes.",
+      "现存桥梁建于1345年，桥上布满商铺。1565年建成的瓦萨里走廊连接美第奇住所与行政办公楼。先在河岸观察桥体再过桥，回望乌菲兹。走廊需独立入场。建议20–30分钟。"
+    ],
+    "highlights": [
+      [
+        "Shops on the bridge",
+        "桥上商铺"
+      ],
+      [
+        "Vasari Corridor",
+        "瓦萨里走廊"
+      ],
+      [
+        "View back to the Uffizi",
+        "回望乌菲兹"
+      ]
+    ],
+    "official": "",
+    "minutes": 25
+  },
+  {
+    "id": 32,
+    "names": [
+      "Michelangelo Square",
+      "米开朗基罗广场",
+      "Piazzale Michelangelo"
+    ],
+    "city": 3,
+    "guide": [
+      "Designed in the nineteenth century by Giuseppe Poggi, this terrace frames the cathedral dome, Palazzo Vecchio and Arno bridges. The bronze David is a replica. Arrive before sunset, identify the skyline and allow time for the uphill walk; use a bus or taxi if tired. Optional San Miniato al Monte is farther uphill.",
+      "19世纪由朱塞佩·波吉设计，平台可同时看到大教堂穹顶、旧宫与阿诺河桥梁。青铜《大卫》是复制品。日落前抵达，辨认天际线并预留上坡时间；疲劳时乘公交或出租车。更高处圣米尼亚托教堂可选。"
+    ],
+    "highlights": [
+      [
+        "Arno bridges",
+        "阿诺河上的桥梁"
+      ],
+      [
+        "Cathedral skyline",
+        "大教堂天际线"
+      ],
+      [
+        "Bronze David replica",
+        "青铜《大卫》复制品"
+      ]
+    ],
+    "official": "",
+    "minutes": 35
+  },
+  {
+    "id": 33,
+    "names": [
+      "St Mary Major",
+      "圣母大殿",
+      "Basilica di Santa Maria Maggiore"
+    ],
+    "city": 1,
+    "guide": [
+      "The fifth-century basilica preserves early Christian nave and triumphal-arch mosaics. Look at the apse mosaic, coffered ceiling and the crypt beneath the altar. The legend of miraculous August snow explains the dedication tradition, not a verified meteorological event. Allow 40–60 minutes, subject to Sunday worship.",
+      "五世纪教堂保存早期基督教中殿与凯旋拱马赛克。观察后殿马赛克、藻井天花板和祭坛下地下空间。八月奇迹降雪属于奉献传统传说，而非确证气象事件。建议40–60分钟，周日礼拜可能限制参观。"
+    ],
+    "highlights": [
+      [
+        "Early Christian mosaics",
+        "早期基督教马赛克"
+      ],
+      [
+        "Coffered ceiling",
+        "藻井天花板"
+      ],
+      [
+        "Crypt beneath the altar",
+        "祭坛下的地下空间"
+      ]
+    ],
+    "official": "",
+    "minutes": 50
+  },
+  {
+    "id": 34,
+    "names": [
+      "People’s Square",
+      "人民广场",
+      "Piazza del Popolo"
+    ],
+    "city": 1,
+    "guide": [
+      "The Egyptian obelisk was brought to Rome under Augustus and moved here in the sixteenth century. Compare the twin churches and the three streets radiating south. Santa Maria del Popolo contains Caravaggio’s Conversion of Saint Paul and Crucifixion of Saint Peter if accessible. Allow 30–45 minutes.",
+      "埃及方尖碑在奥古斯都时期运至罗马，16世纪迁至此处。对比双子教堂及向南放射的三条街道。如开放，人民圣母教堂内可看卡拉瓦乔《圣保罗皈依》《圣彼得受难》。建议30–45分钟。"
+    ],
+    "highlights": [
+      [
+        "Egyptian obelisk",
+        "埃及方尖碑"
+      ],
+      [
+        "Twin churches",
+        "双子教堂"
+      ],
+      [
+        "Caravaggio’s two paintings",
+        "卡拉瓦乔的两幅名画"
+      ]
+    ],
+    "official": "",
+    "minutes": 35
+  },
+  {
+    "id": 35,
+    "names": [
+      "Borghese Gardens",
+      "波格赛公园",
+      "Villa Borghese"
+    ],
+    "city": 1,
+    "guide": [
+      "The former Borghese estate is now a major public park. Walk from Piazza del Popolo up to the Pincio terrace for views, then enjoy the landscaped paths. The Borghese Gallery is a separate timed museum with Bernini’s Apollo and Daphne and Caravaggio paintings. Allow 45–60 minutes outdoors.",
+      "原波格赛家族庄园现为大型公共公园。从人民广场登平丘观景台，再沿园林步道游览。波格赛美术馆需独立预约，藏贝尔尼尼《阿波罗与达芙妮》及卡拉瓦乔绘画。室外45–60分钟。"
+    ],
+    "highlights": [
+      [
+        "Pincio terrace",
+        "平丘观景台"
+      ],
+      [
+        "Landscaped walks",
+        "园林步道"
+      ],
+      [
+        "Borghese Gallery nearby",
+        "附近的博尔盖塞美术馆"
+      ]
+    ],
+    "official": "",
+    "minutes": 50
+  },
+  {
+    "id": 36,
+    "names": [
+      "Borghese Gallery",
+      "博尔盖塞美术馆",
+      "Galleria Borghese"
+    ],
+    "city": 1,
+    "guide": [
+      "Bernini’s Apollo and Daphne, David, and Caravaggio paintings. Allow two hours; timed booking essential.",
+      "贝尔尼尼《阿波罗与达芙妮》《大卫》及卡拉瓦乔绘画。建议两小时，提前预约。"
+    ],
+    "highlights": [
+      [
+        "Bernini’s Apollo and Daphne",
+        "贝尔尼尼《阿波罗与达芙妮》"
+      ],
+      [
+        "Bernini’s David",
+        "贝尔尼尼《大卫》"
+      ],
+      [
+        "Caravaggio paintings",
+        "卡拉瓦乔绘画"
+      ]
+    ],
+    "official": "https://galleriaborghese.beniculturali.it/",
+    "minutes": 120
+  },
+  {
+    "id": 37,
+    "names": [
+      "Accademia Gallery",
+      "学院美术馆",
+      "Galleria dell’Accademia"
+    ],
+    "city": 3,
+    "guide": [
+      "Michelangelo’s David and unfinished Prisoners. Allow 60–90 minutes; substitute for Uffizi if necessary.",
+      "米开朗基罗《大卫》与未完成的奴隶雕像。建议60–90分钟，可替代乌菲兹。"
+    ],
+    "highlights": [
+      [
+        "Michelangelo’s David",
+        "米开朗基罗《大卫》"
+      ],
+      [
+        "Unfinished Prisoners",
+        "未完成的《奴隶》组雕"
+      ]
+    ],
+    "official": "https://www.galleriaaccademiafirenze.it/",
+    "minutes": 75
+  },
+  {
+    "id": 38,
+    "names": [
+      "Capitoline Museums",
+      "卡比托利欧博物馆",
+      "Musei Capitolini"
+    ],
+    "city": 1,
+    "guide": [
+      "Equestrian Marcus Aurelius, Capitoline Wolf, ancient sculpture. Allow two hours.",
+      "马可·奥勒留骑马像、母狼雕像与古代雕塑。建议两小时。"
+    ],
+    "highlights": [
+      [
+        "Marcus Aurelius bronze",
+        "马可·奥勒留青铜骑马像"
+      ],
+      [
+        "Capitoline Wolf",
+        "卡比托利欧母狼"
+      ],
+      [
+        "Ancient sculpture",
+        "古代雕塑"
+      ]
+    ],
+    "official": "https://www.museicapitolini.org/",
+    "minutes": 120
+  },
+  {
+    "id": 39,
+    "names": [
+      "Pitti Palace",
+      "皮蒂宫",
+      "Palazzo Pitti"
+    ],
+    "city": 3,
+    "guide": [
+      "Palatine Gallery and Medici collections; allow two hours.",
+      "帕拉蒂纳美术馆与美第奇收藏，建议两小时。"
+    ],
+    "highlights": [
+      [
+        "Palatine Gallery",
+        "帕拉蒂纳美术馆"
+      ],
+      [
+        "Medici collections",
+        "美第奇收藏"
+      ]
+    ],
+    "official": "https://www.uffizi.it/",
+    "minutes": 120
+  },
+  {
+    "id": 40,
+    "names": [
+      "Medici Chapels",
+      "美第奇礼拜堂",
+      "Cappelle Medicee"
+    ],
+    "city": 3,
+    "guide": [
+      "Michelangelo’s New Sacristy and allegories of time. Allow one hour.",
+      "米开朗基罗新圣器室与时间寓意雕塑，建议一小时。"
+    ],
+    "highlights": [
+      [
+        "Michelangelo’s New Sacristy",
+        "米开朗基罗新圣器室"
+      ],
+      [
+        "Allegories of time",
+        "时间寓意雕塑"
+      ]
+    ],
+    "official": "https://www.bargellomusei.it/",
+    "minutes": 60
+  }
+]

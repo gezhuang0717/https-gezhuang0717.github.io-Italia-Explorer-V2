@@ -329,3 +329,9 @@ dialog::backdrop{background:#071d35a3;backdrop-filter:blur(3px)}
 .bookcover .btns{flex-wrap:wrap}
 @media(max-width:600px){.pubactions{gap:7px}.pubactions .mapbtn{font-size:.92rem;padding:8px 12px;gap:6px}.pubactions svg{width:17px}.bookcover .outline{padding:9px 10px}.bookcover img{width:22%}}
 @media(max-width:365px){.pubactions svg{display:none}.bookcover .outline svg{display:none}}
+
+/* Dated public operator notices: readable text on narrow phones. */
+.notice-block { margin-top: 1.5rem; border-top: 1px solid var(--line, #d8d1c5); padding-top: 1rem; }
+.notice-block article { padding: .8rem 0; }
+.notice-block article p { margin: .45rem 0 .75rem; }
+.notice-block .btns { flex-wrap: wrap; }

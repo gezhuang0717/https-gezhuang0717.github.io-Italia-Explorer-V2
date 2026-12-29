@@ -1,0 +1,259 @@
+{
+  "stays": [
+    {
+      "city": 1,
+      "area": "Roma Termini · Monti",
+      "map": "Monti, Roma, Italia",
+      "text": [
+        "Termini works well for frequent train journeys. Choose Monti for small streets and evenings near the ancient centre. Check the actual walk from the station entrance before choosing a room.",
+        "特米尼车站周边便于搭火车。喜欢老街、傍晚想去古迹区散步，可选蒙蒂区。选房前先查清从车站出口步行到住处的实际路线。"
+      ]
+    },
+    {
+      "city": 3,
+      "area": "Santa Maria Novella · Santa Croce",
+      "map": "Santa Maria Novella, Firenze, Italia",
+      "text": [
+        "Santa Maria Novella is convenient for regional trains. Santa Croce puts the river, the basilica and the Galileo Museum within easy reach on foot.",
+        "新圣母车站周边方便乘区域列车。选圣十字区可步行前往阿诺河、圣十字大教堂和伽利略博物馆。"
+      ]
+    },
+    {
+      "city": 4,
+      "area": "Pisa Centrale · Santa Maria",
+      "map": "Santa Maria, Pisa, Italia",
+      "text": [
+        "The station side of the Arno suits rail connections. North of the river, Santa Maria is closer to the university quarter and Piazza dei Miracoli.",
+        "阿诺河南岸车站周边适合换乘火车。北岸圣玛利亚区更靠近大学街区与奇迹广场。"
+      ]
+    }
+  ],
+  "rail": [
+    {
+      "from": "Roma Termini",
+      "to": "Firenze Santa Maria Novella",
+      "service": "Frecciarossa / Italo",
+      "minutes": "85–100"
+    },
+    {
+      "from": "Firenze Santa Maria Novella",
+      "to": "Pisa Centrale",
+      "service": "Regionale",
+      "minutes": "50–80"
+    }
+  ],
+  "notes": [
+    [
+      "Compare room rates including local taxes, cancellation terms and reception hours before you book.",
+      "预订前确认含当地税费的总价、取消政策和前台服务时间。"
+    ],
+    [
+      "High-speed services use reserved seats. For regional journeys, check the ticket conditions and follow the operator’s validation instructions.",
+      "高铁按预订座位乘坐。区域列车请查看车票条款，并遵循运营商的验票规定。"
+    ],
+    [
+      "From Termini, take metro A for Spagna, Barberini, Ottaviano or Flaminio and B for Colosseo or Circo Massimo. Check ATAC for service changes.",
+      "从 Termini 出发，地铁 A 线可到 Spagna、Barberini、Ottaviano、Flaminio，B 线可到 Colosseo 和 Circo Massimo。临时调整请查 ATAC。"
+    ],
+    [
+      "Protect valuables in crowds and carry comfortable shoes for cobblestones.",
+      "在人群中保管好随身物品，石板路适合穿舒适的步行鞋。"
+    ],
+    [
+      "Wear comfortable shoes and bring a layer for indoor visits. Check worship times before visiting churches. In an emergency, call 112.",
+      "穿舒适的步行鞋，随身带件外套。参观教堂前查询礼拜时段，遇紧急情况请拨 112。"
+    ],
+    [
+      "Check timed entry slots first. Mark each item yourself when ready. This checklist stores progress in this browser and does not place reservations.",
+      "优先查询限时入场名额。准备好后自行勾选，进度只保存在当前浏览器。此清单不代为预订。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": [
+        "Trenitalia",
+        "意大利国家铁路"
+      ],
+      "url": "https://www.trenitalia.com/en.html"
+    },
+    {
+      "title": [
+        "Italo",
+        "Italo 高铁"
+      ],
+      "url": "https://www.italotreno.com/en"
+    },
+    {
+      "title": [
+        "ATAC · Rome transit",
+        "ATAC · 罗马公交"
+      ],
+      "url": "https://www.atac.roma.it/en"
+    },
+    {
+      "title": [
+        "Colosseum",
+        "斗兽场"
+      ],
+      "url": "https://ticketing.colosseo.it/en/"
+    },
+    {
+      "title": [
+        "Vatican Museums",
+        "梵蒂冈博物馆"
+      ],
+      "url": "https://tickets.museivaticani.va/"
+    },
+    {
+      "title": [
+        "St Peter’s Basilica",
+        "圣彼得大教堂"
+      ],
+      "url": "https://www.basilicasanpietro.va/en/"
+    },
+    {
+      "title": [
+        "Leaning Tower of Pisa",
+        "比萨斜塔"
+      ],
+      "url": "https://www.opapisa.it/en/"
+    },
+    {
+      "title": [
+        "Uffizi Gallery",
+        "乌菲兹美术馆"
+      ],
+      "url": "https://www.uffizi.it/en/tickets"
+    },
+    {
+      "title": [
+        "Museo Galileo",
+        "伽利略博物馆"
+      ],
+      "url": "https://www.museogalileo.it/en/"
+    },
+    {
+      "title": [
+        "Santa Croce",
+        "圣十字大教堂"
+      ],
+      "url": "https://www.santacroceopera.it/en/"
+    },
+    {
+      "title": [
+        "Florence Cathedral",
+        "圣母百花大教堂"
+      ],
+      "url": "https://duomo.firenze.it/en/home"
+    },
+    {
+      "title": [
+        "Rome events",
+        "罗马活动"
+      ],
+      "url": "https://www.turismoroma.it/en"
+    }
+  ],
+  "bulletin": [
+    {
+      "section": "transport",
+      "title": [
+        "Fiumicino airport rail",
+        "菲乌米奇诺机场铁路"
+      ],
+      "text": [
+        "Leonardo Express connects the airport and Roma Termini in about 32 minutes. A standard one-way ticket is €14; contactless payment at the marked station gates covers one passenger per card or enabled device. Use the regular booking channels for child or promotional fares. Metrebus city tickets do not cover the airport express.",
+        "Leonardo Express 机场直达列车至罗马特米尼站约 32 分钟。标准单程票 14 欧元，可在指定闸机使用非接触式卡或手机支付，每张卡或设备仅供一位乘客购票。儿童票与优惠票通过常规渠道购买。罗马 Metrebus 市内车票不适用于机场快线。"
+      ],
+      "links": [
+        [
+          "Trenitalia airport service",
+          "国铁机场快线",
+          "https://www.trenitalia.com/en/connections/leonardo-express.html"
+        ]
+      ]
+    },
+    {
+      "section": "transport",
+      "title": [
+        "Rome New Year transport",
+        "罗马跨年交通"
+      ],
+      "text": [
+        "On 31 December 2026, event-related bus diversions start as early as 12:30. Most surface services stop at 21:00; selected buses continue later. Last metro departures from terminals are at 02:30 on 1 January 2027, followed by replacement night buses NMA, NMB, NMB1 and NMC until 08:00. Check your individual route; these are local times.",
+        "2026 年 12 月 31 日，受跨年活动影响，部分公交从 12:30 起绕行，多数地面公交在 21:00 停运，部分线路延长。2027 年 1 月 1 日地铁末班车从各终点站于 02:30 发车，随后 NMA、NMB、NMB1、NMC 夜间接驳公交运行至 08:00。时间均为意大利当地时间，请查询具体线路。"
+      ],
+      "links": [
+        [
+          "ATAC event notice",
+          "ATAC 跨年公告",
+          "https://www.atac.roma.it/tempo-reale/concerto-al-circo-massimo-e-we-run-rome---le-modifiche-alla-rete-del-trasporto-pubblico"
+        ]
+      ]
+    },
+    {
+      "section": "booking",
+      "title": [
+        "Colosseum: compare ticket types",
+        "斗兽场：对比票种"
+      ],
+      "text": [
+        "If standard timed admission is unavailable, compare Only Arena (arena floor only), Full Experience Arena, Underground and Arena, Attic, and other listed experiences. Independently check each product for your date in the official booking portal. Forum Pass SUPER covers the archaeological areas but does not admit you to the Colosseum. A ticket listing is not proof of available slots.",
+        "若普通限时入场票售罄，可分别查询仅竞技场层、完整体验竞技场、地下层与竞技场、顶层等官方票种，每种票都须单独确认目标日期的实时余票。Forum Pass SUPER 可参观考古区，但不能进入斗兽场。票种存在并不代表仍有余票。"
+      ],
+      "links": [
+        [
+          "Ticket types and conditions",
+          "票种及规则",
+          "https://colosseo.it/en/opening-times-and-tickets/"
+        ],
+        [
+          "Official booking",
+          "官方购票",
+          "https://ticketing.colosseo.it/en/"
+        ]
+      ]
+    },
+    {
+      "section": "booking",
+      "title": [
+        "Vatican Museums: holiday hours",
+        "梵蒂冈博物馆：节日开放时间"
+      ],
+      "text": [
+        "On 31 December 2026 the last entrance is 13:00 and museum sectors close at 15:00. The museums close on 1 and 6 January 2027. Check the official ticket portal before travel; the basilica has a separate entrance and schedule. No museum ticket is implied by basilica access.",
+        "2026 年 12 月 31 日博物馆最后入场时间 13:00，各展区 15:00 关闭。2027 年 1 月 1 日、6 日闭馆。出发前请查官方售票页面。圣彼得大教堂有独立入口与开放安排，参观教堂并不等于持有博物馆门票。"
+      ],
+      "links": [
+        [
+          "Official hours",
+          "官方开放时间",
+          "https://www.museivaticani.va/content/museivaticani/en/info/orari-musei-vaticani.html"
+        ],
+        [
+          "Official booking",
+          "官方购票",
+          "https://tickets.museivaticani.va/"
+        ]
+      ]
+    },
+    {
+      "section": "booking",
+      "title": [
+        "Uffizi: admission rates for 2027",
+        "乌菲兹美术馆：2027 年票价"
+      ],
+      "text": [
+        "For visits from 1 January 2027, the adult single ticket costs €26 when purchased that day or €30 in advance. The corresponding after-16:00 tickets cost €20 and €24. These are tariff effective dates, not a promise that the museum is open that day. Verify opening and available entry times separately.",
+        "自 2027 年 1 月 1 日起，成人单次参观票当日购买 26 欧元、提前购买 30 欧元；16:00 后入场票分别为 20 和 24 欧元。这里是票价生效日期，并非保证当日开馆。请另查开放时间及可选入场时段。"
+      ],
+      "links": [
+        [
+          "Uffizi price notice",
+          "乌菲兹票价公告",
+          "https://www.uffizi.it/en/notices/start-of-sales-for-2027-and-price-updates"
+        ]
+      ]
+    }
+  ]
+}
