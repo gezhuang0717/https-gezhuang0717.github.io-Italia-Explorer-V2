@@ -18,3 +18,9 @@ Five dated, public operator notices: Fiumicino airport rail, Rome New Year trans
 [Main GitHub Pages guide](https://gezhuang0717.github.io/Italia-Explorer-V2/) is served from the separate academic-site repository; this source repository has no Pages deployment of its own. [Hosted public V4](https://italia-explorer-2627.swirlingcarnation7.chatgpt.site/) is independently verified. Original 46-page guides unchanged. Source data in data/, regenerate content with node build.cjs, check 174 bilingual renders and eight downloads with node check.cjs; run scripts/build-bulletin.py to rebuild Word, render to PDF using LibreOffice and inspect both pages. SHA256SUMS preserves original unchanged assets and includes updated source.
 
 公开公告补充独立于原46页手册，所有旧文件保留。GitHub Pages 发布与源码更新区分；请以运营商最新公告为准。
+
+## 30 December 2026 itinerary refresh / 路线更新
+
+Public afternoon Pisa sample, updated station-to-monument walking route, complete-ticket reference and flexible rail planning. Original guides preserved; print the current itinerary from the site. No personal bookings, travel dates, flights or accommodation details added.
+
+公开比萨下午参考路线、寄存行李及交通提示已更新；历史手册保留，可打印最新网页行程。未发布私人订票或住宿详情。

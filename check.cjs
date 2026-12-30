@@ -8,6 +8,8 @@ ctx.assert=assert
 ctx.files=['guide-en.pdf','guide-en.docx','guide-zh.pdf','guide-zh.docx','bulletin-en.pdf','bulletin-en.docx','bulletin-zh.pdf','bulletin-zh.docx'].map(f=>'v2/'+f)
 const report=vm.runInContext(String.raw`(()=>{
 assert.equal(DAYS.length,6)
+assert.ok(DAYS[3].rows.some(r=>r[0]==="14:00"&&r[2].includes("Example")))
+assert.ok(!JSON.stringify(DAYS).includes("11:28"))
 assert.equal(PLACES.length,40)
 assert.equal(DATA.stays.length,3)
 assert.equal(DATA.rail.length,2)
